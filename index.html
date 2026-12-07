@@ -1,5 +1,8 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <title>Bhanthe Walagedara</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="description" content="Ven. Walagedara Dhammawansha Thero, Buddhist monk, meditation teacher and counsellor in Sri Lanka.">
 <link rel="canonical" href="https://www.bhanthewalagedara.com/">
@@ -7,10 +10,13 @@
 <meta property="og:title" content="Ven. Walagedara Dhammawansha Thero">
 <meta property="og:description" content="Purpose is easy to find yet hard to understand. Meditation, Buddhist counselling and Dhamma teaching from Sri Lanka.">
 <meta property="og:url" content="https://www.bhanthewalagedara.com/">
-<meta property="og:image" content="images/hero-1600.jpg">
+<meta property="og:image" content="https://bhanthewalagedara.netlify.app/images/hero-1600.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1195">
+<meta property="og:image:alt" content="Ven. Walagedara Dhammawansha Thero">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Plus+Jakarta+Sans:wght@200..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+Sinhala:wght@300;400&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+Sinhala:wght@300;400&family=Mrs+Saint+Delafield&display=swap">
 <link rel="preload" as="image" href="images/hero-1600.webp" imagesrcset="images/hero-1000.webp 1000w, images/hero-1600.webp 1600w, images/hero-2400.webp 2400w" imagesizes="100vw">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Ven. Walagedara Dhammawansha Thero","jobTitle":"Buddhist monk, teacher and counsellor","url":"https://www.bhanthewalagedara.com/","email":"mailto:connect@bhanthewalagedara.com","address":{"@type":"PostalAddress","addressCountry":"LK"},"sameAs":["https://www.youtube.com/@bhanthewalagedara","https://www.facebook.com/bhanthewalagedara/","https://www.instagram.com/bhanthewalagedara/","https://www.tiktok.com/@bhanthewalagedara","https://open.spotify.com/show/033TgCLuqjXklsp6OFKmZG"]}
@@ -103,17 +109,11 @@ p{margin:0}
    linear-gradient(180deg,rgba(20,26,32,.45) 0%,rgba(20,26,32,0) 22%,rgba(20,26,32,0) 70%,rgba(20,26,32,.4) 100%)}
 .hero-copy{position:absolute;z-index:2;left:50%;right:var(--side-r);top:var(--hy,62%);transform:translateY(-50%);display:flex;justify-content:center}
 .hero-copy h1{width:max-content;max-width:100%}
-.hero-eyebrow{font-family:"Plus Jakarta Sans",var(--sans);font-weight:500;font-size:clamp(.68rem,.72vw,.8rem);letter-spacing:.2em;text-transform:uppercase;opacity:0;margin-bottom:clamp(14px,2.2vh,24px);animation:rise 1.4s var(--ease) forwards}
 .hero h1{font-family:"Plus Jakarta Sans","Helvetica Neue",Arial,sans-serif;font-weight:300;font-size:calc(clamp(2.6rem,4.2vw,5.4rem) - 8px);line-height:1.08;letter-spacing:-.035em;text-transform:uppercase}
 .hero h1 > span{display:block;white-space:nowrap;opacity:0;transform:translateY(18px);animation:rise 1.4s var(--ease) forwards}
 .hero h1 > span:nth-child(2){animation-delay:.2s}
 .hero h1 > span:nth-child(3){animation-delay:.4s}
 .hero h1 > span:nth-child(4){animation-delay:.6s}
-.hero .hero-sub{opacity:0;transform:translateY(12px);animation:rise 1.4s var(--ease) .7s forwards;display:grid;justify-items:start;gap:clamp(24px,5vh,48px);margin-top:clamp(18px,2.8vh,28px)}
-.hero-lead{font-family:"Plus Jakarta Sans",var(--sans);font-weight:400;font-size:clamp(.95rem,1vw,1.08rem);line-height:1.62;max-width:31em;opacity:.92}
-.hero-link{display:inline-flex;align-items:center;gap:12px;font-family:"Plus Jakarta Sans",var(--sans);font-weight:500;font-size:.95rem;text-decoration:none;padding-bottom:6px;border-bottom:1px solid rgba(247,243,236,.7);transition:gap .4s var(--ease)}
-.hero-link:hover{gap:18px}
-.hero-link svg{width:14px;height:14px}
 @keyframes rise{to{opacity:1;transform:none}}
 .scroll-cue{position:absolute;z-index:2;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));width:1px;height:56px;background:linear-gradient(rgba(247,243,236,0),rgba(247,243,236,.8));transform-origin:top;animation:cue 2.8s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
@@ -124,24 +124,17 @@ p{margin:0}
   .hero h1{font-size:min(11.4vw,4.4rem);line-height:calc(1.08em + 2px)}
   /* 3/4 of the screen, but never so short that the headline reaches Bhanthe */
   .hero{height:max(75svh, calc((158px + 4.32 * min(11.4vw, 4.4rem)) / .57));min-height:0}
-  .hero-lead{font-size:.9rem;line-height:1.55}
-  .hero .hero-sub{gap:18px;margin-top:14px}
-  .hero-eyebrow{margin-bottom:12px;font-size:.62rem;letter-spacing:.14em}
   .scroll-cue{display:none}
 }
 /* narrow phones: largest size that still fits the gutter */
 @media (max-width:380px){.hero h1{font-size:11.4vw !important}}
 /* short phones: keep the text clear of Bhanthe */
-@media (max-width:600px) and (max-height:700px){.hero-lead{display:none}.hero .hero-sub{margin-top:12px}}
 /* phones held sideways: short screens */
 @media (orientation:landscape) and (max-height:520px){
   .hero{min-height:0;height:100svh}
   .hero picture img{object-position:28% 100%}
   .hero-copy{top:var(--hy,calc(76px + env(safe-area-inset-top,0px) + (100svh - 76px - env(safe-area-inset-top,0px)) / 2));transform:translateY(-50%);left:50%;right:var(--side-r)}
   .hero h1{font-size:calc(min(11svh,5vw) - 9px);line-height:calc(1.08em + 2px)}
-  .hero-lead{display:none}
-  .hero .hero-sub{margin-top:10px}
-  .hero-eyebrow{margin-bottom:8px;font-size:.62rem}
   .hero::before{background:linear-gradient(270deg,rgba(20,26,32,.86) 0%,rgba(20,26,32,.55) 42%,rgba(20,26,32,0) 66%)}
   .scroll-cue{display:none}
 }
@@ -323,7 +316,7 @@ p{margin:0}
 /* information area */
 .venn-info{grid-area:info;align-self:start;border-top:1px solid var(--line);padding-top:clamp(16px,2.6vh,26px);max-width:46ch;min-height:11.5em;transition:opacity .35s var(--ease),transform .5s var(--ease)}
 .venn-info.swap{opacity:0;transform:translateY(6px)}
-.vi-k{font-family:var(--serif);font-style:italic;color:var(--bronze);font-size:.95rem}
+.vi-k{font-family:var(--serif);font-style:italic;color:var(--bronze);font-size:.95rem;display:block}
 .venn-info h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,1.9vw,1.8rem);line-height:1.15;margin:6px 0 10px}
 .venn-info p{margin:0;color:var(--muted)}
 @media (max-width:900px), (max-width:1199px) and (orientation:portrait){
@@ -455,6 +448,8 @@ footer a{text-decoration:none}
 footer a:hover{color:var(--ink)}
 
 </style>
+</head>
+<body>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
@@ -1087,3 +1082,5 @@ if (!reduce && "IntersectionObserver" in window){
 }
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => panels.forEach(p => draw(p, 4)), 150); });
 </script>
+</body>
+</html>
