@@ -795,7 +795,9 @@ document.getElementById("copyBtn").addEventListener("click", e => {
 /* ---------- Nav ---------- */
 const nav = document.getElementById("nav"), burger = document.getElementById("burger");
 const hero = document.querySelector(".hero");
-const solid = () => nav.classList.toggle("solid", scrollY > hero.offsetHeight - 80);
+const heroH1 = document.querySelector(".hero h1");
+/* go solid once the headline reaches the header, so the two never overlap */
+const solid = () => nav.classList.toggle("solid", scrollY > hero.offsetHeight - 80 || (scrollY > 0 && heroH1.getBoundingClientRect().top < nav.offsetHeight + 12));
 addEventListener("scroll", solid, {passive:true}); solid();
 const setMenu = o => { nav.classList.toggle("open", o); burger.setAttribute("aria-expanded", o); burger.setAttribute("aria-label", o ? "Close menu" : "Open menu"); document.body.style.overflow = o ? "hidden" : ""; };
 burger.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
